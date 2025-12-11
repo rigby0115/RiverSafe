@@ -1,0 +1,41 @@
+name: river_safe
+description: "Aplicación de monitoreo de ríos RiverSafe."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  fl_chart: ^0.66.0
+  flutter_map: ^6.1.0 
+  latlong2: ^0.9.0
+  intl4x: 
+
+  # Iconos base
+  cupertino_icons: ^1.0.8
+
+  # --- RiverSafe Stack ---
+  # Navegación moderna
+  go_router: ^14.0.0
+  # Gestión de Estado
+  flutter_riverpod: ^2.5.1
+  # Tipografía
+  google_fonts: ^6.2.1
+  # Gráficos vectoriales
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Descomenta esto cuando agregues tus logos o imágenes
+  assets:
+    - assets/images/
